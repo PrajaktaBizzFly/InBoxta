@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f1a"/>
+  <circle cx="930" cy="300" r="220" fill="#6c7cff" opacity=".14"/>
+  <text x="90" y="260" fill="#e8ecf5" font-family="Arial,sans-serif" font-size="74" font-weight="700">Pending Work Zero,</text>
+  <text x="90" y="350" fill="#e8ecf5" font-family="Arial,sans-serif" font-size="74" font-weight="700">not Inbox Zero.</text>
+  <text x="90" y="430" fill="#9aa3b8" font-family="Arial,sans-serif" font-size="30">AI finds the work in your email. You approve every send.</text>
+</svg>

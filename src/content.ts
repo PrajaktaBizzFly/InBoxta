@@ -1,0 +1,241 @@
+export const content = {
+  nav: ['How it works', 'Privacy', 'Plans'],
+  navLabels: {
+    login: 'Log in',
+    startFree: 'Start free',
+  },
+  infoCardsAmbient: {
+    focus: 'Today’s focus',
+    deadline: 'Deadline timeline',
+    draft: 'Draft ready, awaiting your approval',
+    commitments: 'Commitments',
+    privacy: 'Privacy',
+    basicEmail: 'Works even when AI is down',
+    providers: 'Gmail today, Outlook coming soon',
+    categories: 'Category cloud',
+    askAi: 'Ask AI',
+  },
+  heroChips: [
+    { title: 'Gmail connected', detail: 'Outlook coming soon', kind: 'gmail' },
+    { title: 'Auto-sorted into 16 categories', detail: 'Action, Reply, Finance, OTP and more', kind: 'sort' },
+    { title: 'Nothing sends without your approval', detail: 'You approve every send', kind: 'lock' },
+  ],
+  trustBadges: ['Gmail today', 'Outlook coming soon', 'DPDP and GDPR basis'],
+  categoryMarquee: [
+    'Action Required', 'Reply Required', 'Finance', 'OTP', 'Follow Up', 'Waiting',
+    'Meetings', 'Receipts', 'Newsletters', 'Promotions', 'Security Alerts', 'Done',
+  ],
+  hero: {
+    eyebrow: 'Gmail workspace',
+    title: 'Pending Work Zero, not Inbox Zero.',
+    subhead:
+      'InBoxta reads your Gmail, finds the work hiding inside, and shows you only what needs you. AI drafts. You approve. Nothing sends without you.',
+  },
+  heroMailbox: [
+    {
+      label: 'Action Required',
+      dot: '#FBBF24',
+      darkChipBg: 'rgba(251,191,36,.18)',
+      darkChipText: '#FFD66B',
+      lightChipBg: 'rgba(251,191,36,.14)',
+      lightChipText: '#805800',
+      subject: 'Revised proposal needed',
+      meaning: 'Something needs doing. Its tasks and deadline are highlighted.',
+    },
+    {
+      label: 'Reply Required',
+      dot: '#FB7185',
+      darkChipBg: 'rgba(251,113,133,.18)',
+      darkChipText: '#FFC0CF',
+      lightChipBg: 'rgba(251,113,133,.14)',
+      lightChipText: '#9B2C46',
+      subject: 'Question about delivery date',
+      meaning: 'Someone is waiting on you. An AI draft is ready for your approval.',
+    },
+    {
+      label: 'Finance',
+      dot: '#34D399',
+      darkChipBg: 'rgba(52,211,153,.18)',
+      darkChipText: '#8BE9B7',
+      lightChipBg: 'rgba(52,211,153,.14)',
+      lightChipText: '#17653E',
+      subject: 'Invoice for review',
+      meaning: 'Invoices and payments include detected amounts and due dates.',
+    },
+    {
+      label: 'OTP',
+      dot: '#60A5FA',
+      darkChipBg: 'rgba(96,165,250,.18)',
+      darkChipText: '#91C5FF',
+      lightChipBg: 'rgba(96,165,250,.14)',
+      lightChipText: '#1D4E89',
+      subject: 'Verification code hidden',
+      meaning: 'Verification codes stay separate and are never sent to AI providers.',
+    },
+    {
+      label: 'Follow Up',
+      dot: '#A78BFA',
+      darkChipBg: 'rgba(167,139,250,.18)',
+      darkChipText: '#CDB8FF',
+      lightChipBg: 'rgba(167,139,250,.14)',
+      lightChipText: '#59399B',
+      subject: 'Waiting on Finance',
+      meaning: 'Reminders help track replies you are waiting on.',
+    },
+    {
+      label: 'Done',
+      dot: '#2DD4BF',
+      darkChipBg: 'rgba(45,212,191,.18)',
+      darkChipText: '#9AF3E6',
+      lightChipBg: 'rgba(45,212,191,.14)',
+      lightChipText: '#0B6A64',
+      subject: 'Contract signed',
+      meaning: 'Work is complete when it is resolved, not merely read.',
+    },
+  ],
+  trust: 'AI never sends on its own · Platform admins never see your email',
+  howItWorks: {
+    heading: 'How InBoxta works',
+    subhead: 'From inbox to done, in five simple steps.',
+    summary: 'Connect → Sort → Find work → Approve → Done.',
+    note: 'AI never sends on its own. Every send needs your approval.',
+    cta: 'Start free',
+  },
+  howItWorksSteps: [
+    {
+      title: 'Connect your mailbox.',
+      description: 'Sign in with Gmail. Outlook is coming soon. Teams: an Admin approves each mailbox first; individuals are approved automatically.',
+      icon: 'mailbox',
+    },
+    {
+      title: 'InBoxta sorts your mail.',
+      description: 'Mail is labelled automatically: Action Required, Reply Required, Finance, OTP, Promotions and more. Noise steps back.',
+      icon: 'sort',
+    },
+    {
+      title: 'Work is found for you.',
+      description: 'Requests, deadlines and commitments are pulled out of emails as clear actions, with priority and the source shown.',
+      icon: 'tasks',
+    },
+    {
+      title: 'AI drafts, you approve.',
+      description: 'Reply drafts are prepared and checked for missing information. Nothing is sent until you approve it.',
+      icon: 'approve',
+    },
+    {
+      title: "Track it until it's done.",
+      description: 'Follow-ups and reminders keep going until the work is complete, not just read or replied to.',
+      icon: 'track',
+    },
+  ],
+  chapters: [
+    {
+      id: 'categorise',
+      eyebrow: '01 · Categorise',
+      title: 'Your inbox, sorted before you open it.',
+      body:
+        'Automatic categorisation separates action from noise. One email can carry several categories, such as Finance and Action Required.',
+      categories: ['Action Required', 'Reply Required', 'Follow Up', 'Waiting', 'Info', 'OTP & Security', 'Promotions'],
+    },
+    {
+      id: 'requests',
+      eyebrow: '02 · Detect work',
+      title: 'One email. Three tasks. Zero missed.',
+      body:
+        'Requests become actions with an owner, priority, deadline and status. Example: update proposal pricing, confirm the timeline, and submit the revised proposal before Friday 5 PM.',
+    },
+    {
+      id: 'approval',
+      eyebrow: '03 · Draft and approve',
+      title: 'AI drafts. You decide.',
+      body:
+        'Reply drafts use thread history and your writing style. Missing information is highlighted, never made up.',
+    },
+    {
+      id: 'follow-ups',
+      eyebrow: '04 · Keep commitments',
+      title: 'Never lose a follow-up or a promise.',
+      body:
+        'Track incoming and outgoing follow-ups, My Commitments, Others’ Commitments, blockers, dependencies and resolution.',
+    },
+    {
+      id: 'resolution',
+      eyebrow: '05 · Resolve',
+      title: 'Done means done.',
+      body:
+        'Reading or replying is not completion. Pending work closes only when the work itself is resolved.',
+    },
+  ],
+  chapterVisuals: {
+    awaiting: 'Awaiting your approval',
+    approved: 'Approved by you',
+  },
+  privacy: {
+    eyebrow: 'Privacy by design',
+    title: 'Your email stays yours.',
+    body:
+      'Provider OAuth uses minimum permissions. Tokens and API keys are encrypted, organisation data stays isolated, and the Super Admin never sees email content.',
+    nodes: ['You: can read', 'Admin: counts only', 'Super Admin: metadata only'],
+    bullets: [
+      'OTPs and unnecessary confidential data are excluded from AI providers',
+      'Prompt-injection protection',
+      'User-controlled AI exclusions',
+      'DPDP (India) and GDPR compliance basis',
+      'Basic email keeps working when AI is unavailable',
+    ],
+  },
+  plans: [
+    { name: 'Individual Free', seats: '1 seat', mailboxes: '1 mailbox', ai: '300 analyses / month', drafts: '30 drafts / month', team: { label: 'Team features', value: 'Not included' } },
+    { name: 'Individual Pro', seats: '1 seat', mailboxes: '5 mailboxes', ai: '5,000 analyses / month', drafts: '500 drafts / month', team: { label: 'Team features', value: 'Not included' } },
+    { name: 'Individual BYOK', seats: '1 seat', mailboxes: '5 mailboxes', ai: 'Own API usage', drafts: 'Own API usage', team: { label: 'Team features', value: 'Not included' } },
+    { name: 'Business', seats: 'Plan based', mailboxes: 'Plan based', ai: 'Plan based', drafts: 'Plan based', team: { label: 'Team, shared mailboxes and org reports', value: 'Included' } },
+  ],
+  closingCards: [
+    { title: 'Privacy', rows: ['You: can read', 'Admin: counts only', 'Super Admin: metadata only'] },
+    { title: 'Works even when AI is down', rows: ['Basic email keeps working', 'Send, receive and search stay available', 'AI work resumes when available'] },
+    { title: 'Gmail today, Outlook coming soon', rows: ['Gmail active', 'Outlook coming soon', 'More providers later'] },
+  ],
+  footer: {
+    description: 'AI email and work management. Pending Work Zero, not Inbox Zero.',
+    badges: ['Gmail today', 'Outlook coming soon'],
+    assurance: 'AI never sends on its own.',
+    headings: {
+      product: 'Product',
+      trust: 'Trust',
+      company: 'Company',
+      getStarted: 'Get started',
+    },
+    productLinks: [
+      { label: 'How it works', href: '#how-it-works' },
+      { label: 'Features', href: '#categorise' },
+      { label: 'Plans', href: '#plans' },
+    ],
+    trustLinks: [
+      { label: 'Privacy', href: '#privacy' },
+      { label: 'Security', href: '#security' },
+      { label: 'Data visibility', href: '#privacy' },
+    ],
+    companyLinks: [
+      { label: 'About', href: '#top' },
+      { label: 'Contact', href: 'contact' },
+      { label: 'Request a business trial', href: 'contact' },
+    ],
+    labels: {
+      startFree: 'Start free',
+      login: 'Log in',
+      requestTrial: 'Request a business trial',
+      backToTop: 'Back to top',
+      copyright: 'All rights reserved.',
+      privacy: 'Privacy',
+      terms: 'Terms',
+      security: 'Security',
+      dataBasis: 'DPDP and GDPR basis',
+    },
+  },
+  footerSocials: [],
+  final: {
+    title: 'Close the work, not just the inbox.',
+    body: 'Start with Gmail. Outlook is coming soon.',
+  },
+}
+

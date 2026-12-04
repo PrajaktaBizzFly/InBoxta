@@ -1,0 +1,145 @@
+:root {
+  --bg-0:#070A16;
+  --bg-1:#0B1022;
+  --surface-1:#10162D;
+  --surface-2:#151D3A;
+  --border:#242E57;
+  --border-strong:#34417A;
+  --text:#EAEEFA;
+  --text-muted:#98A2C3;
+  --primary:#7C6CFF;
+  --primary-soft:rgba(124,108,255,.16);
+  --secondary:#22D3EE;
+  --secondary-soft:rgba(34,211,238,.14);
+  --accent-warm:#FBBF24;
+  --success:#34D399;
+  --danger:#FB7185;
+  --glow-a:rgba(124,108,255,.30);
+  --glow-b:rgba(34,211,238,.20);
+  --glow-c:rgba(244,114,182,.14);
+  --grid-line:rgba(150,165,255,.07);
+  --bg-readability:radial-gradient(ellipse at 68% 42%,rgba(124,108,255,.10),transparent 32rem);
+  --card-gap:clamp(8px,1.2vw,14px);
+  --card-gap-lg:clamp(12px,1.5vw,20px);
+  --card-gap-sm:8px;
+  --row-card-gap:clamp(10px,1.3vw,16px);
+  --row-card-gap-sm:8px;
+  --card-pad:clamp(14px,1.6vw,20px);
+  --story-gap:clamp(12px,1.5vw,20px);
+  --story-card-pad:clamp(14px,1.6vw,20px);
+  --section-space:clamp(32px,5vw,64px);
+  --nav-height:64px;
+  --flow-line:rgba(232,236,245,.25);
+  --flow-dot:#6c7cff;
+  --flow-dot-text:#0b0f1a;
+  --flow-card-bg:#121829;
+  --flow-card-border:#2A3560;
+  --page-background:
+    radial-gradient(circle at 70% 20%,rgba(108,124,255,.11),transparent 24rem),
+    var(--ink);
+  --pattern-color:transparent;
+  --bg-shape:transparent;
+  --card-shadow:0 28px 80px rgba(0,0,0,.18);
+  --plan-card-shadow:none;
+  --content-card-bg:color-mix(in srgb,var(--surface) 94%,transparent);
+  --plan-card-bg:color-mix(in srgb,var(--surface) 88%,transparent);
+  --fallback-border:rgba(255,255,255,.12);
+  --fallback-card:linear-gradient(135deg,rgba(255,255,255,.12),rgba(108,124,255,.05));
+  --scene-fallback-bg:
+    radial-gradient(circle at 68% 48%,rgba(108,124,255,.18),transparent 22%),
+    radial-gradient(circle at 25% 35%,rgba(45,212,191,.08),transparent 18%);
+}
+
+:root[data-theme="light"] {
+  --bg-0:#F6F7FC;
+  --bg-1:#EEF1FA;
+  --surface-1:#FFFFFF;
+  --surface-2:#F3F5FD;
+  --border:#DCE2F4;
+  --border-strong:#B9C3E6;
+  --text:#0E1330;
+  --text-muted:#566083;
+  --primary:#5B4BFF;
+  --primary-soft:rgba(91,75,255,.10);
+  --secondary:#0891B2;
+  --secondary-soft:rgba(8,145,178,.10);
+  --accent-warm:#D97706;
+  --success:#059669;
+  --danger:#E11D48;
+  --glow-a:rgba(124,108,255,.22);
+  --glow-b:rgba(34,211,238,.20);
+  --glow-c:rgba(244,114,182,.16);
+  --grid-line:rgba(60,75,160,.09);
+  --bg-readability:radial-gradient(ellipse at 68% 42%,rgba(124,108,255,.08),transparent 32rem);
+  --flow-line:rgba(40,55,110,.25);
+  --flow-dot:#4B5BFF;
+  --flow-dot-text:#fff;
+  --flow-card-bg:#fff;
+  --flow-card-border:#DDE3F3;
+  --page-background:
+    radial-gradient(ellipse at 86% 6%,rgba(75,91,255,.16),transparent 28rem),
+    radial-gradient(ellipse at 7% 48%,rgba(14,165,160,.14),transparent 26rem),
+    radial-gradient(ellipse at 72% 68%,rgba(251,191,36,.12),transparent 28rem),
+    linear-gradient(180deg,#F7F5F1 0%,#EEF2FB 55%,#E7ECFA 100%);
+  --pattern-color:rgba(40,55,110,.09);
+  --bg-shape:rgba(40,55,110,.12);
+  --card-shadow:0 6px 20px rgba(30,40,80,.08);
+  --plan-card-shadow:0 6px 20px rgba(30,40,80,.08);
+  --content-card-bg:#fff;
+  --plan-card-bg:#fff;
+  --fallback-border:rgba(40,55,110,.12);
+  --fallback-card:linear-gradient(135deg,rgba(255,255,255,.92),rgba(108,124,255,.08));
+  --scene-fallback-bg:
+    radial-gradient(ellipse at 86% 6%,rgba(75,91,255,.16),transparent 28rem),
+    radial-gradient(ellipse at 7% 48%,rgba(14,165,160,.14),transparent 26rem),
+    radial-gradient(ellipse at 72% 68%,rgba(251,191,36,.12),transparent 28rem);
+}
+
+:root[data-theme="dark"] {
+  --flow-line:rgba(232,236,245,.25);
+  --flow-dot:#6c7cff;
+  --flow-dot-text:#0b0f1a;
+  --flow-card-bg:#121829;
+  --flow-card-border:#2A3560;
+  --page-background:
+    radial-gradient(circle at 70% 20%,rgba(108,124,255,.11),transparent 24rem),
+    var(--ink);
+  --pattern-color:transparent;
+  --bg-shape:transparent;
+  --card-shadow:0 28px 80px rgba(0,0,0,.18);
+  --plan-card-shadow:none;
+  --content-card-bg:color-mix(in srgb,var(--surface) 94%,transparent);
+  --plan-card-bg:color-mix(in srgb,var(--surface) 88%,transparent);
+  --fallback-border:rgba(255,255,255,.12);
+  --fallback-card:linear-gradient(135deg,rgba(255,255,255,.12),rgba(108,124,255,.05));
+  --scene-fallback-bg:
+    radial-gradient(circle at 68% 48%,rgba(108,124,255,.18),transparent 22%),
+    radial-gradient(circle at 25% 35%,rgba(45,212,191,.08),transparent 18%);
+}
+
+@media(prefers-color-scheme:light) {
+  :root:not([data-theme]) {
+    --flow-line:rgba(40,55,110,.25);
+    --flow-dot:#4B5BFF;
+    --flow-dot-text:#fff;
+    --flow-card-bg:#fff;
+    --flow-card-border:#DDE3F3;
+    --page-background:
+      radial-gradient(ellipse at 86% 6%,rgba(75,91,255,.16),transparent 28rem),
+      radial-gradient(ellipse at 7% 48%,rgba(14,165,160,.14),transparent 26rem),
+      radial-gradient(ellipse at 72% 68%,rgba(251,191,36,.12),transparent 28rem),
+      linear-gradient(180deg,#F7F5F1 0%,#EEF2FB 55%,#E7ECFA 100%);
+    --pattern-color:rgba(40,55,110,.09);
+    --bg-shape:rgba(40,55,110,.12);
+    --card-shadow:0 6px 20px rgba(30,40,80,.08);
+    --plan-card-shadow:0 6px 20px rgba(30,40,80,.08);
+    --content-card-bg:#fff;
+    --plan-card-bg:#fff;
+    --fallback-border:rgba(40,55,110,.12);
+    --fallback-card:linear-gradient(135deg,rgba(255,255,255,.92),rgba(108,124,255,.08));
+    --scene-fallback-bg:
+      radial-gradient(ellipse at 86% 6%,rgba(75,91,255,.16),transparent 28rem),
+      radial-gradient(ellipse at 7% 48%,rgba(14,165,160,.14),transparent 26rem),
+      radial-gradient(ellipse at 72% 68%,rgba(251,191,36,.12),transparent 28rem);
+  }
+}

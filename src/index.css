@@ -1,0 +1,7 @@
+:root { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+@media(prefers-color-scheme:light) {
+  :root:not([data-theme]) {
+    color-scheme:light;
+  }
+}
